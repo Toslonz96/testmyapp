@@ -301,7 +301,6 @@ class _HomeScreenState extends State<HomeScreen> {
                      height: 200,
                      width: 400,
                       fit: BoxFit.cover,
-                      borderRadius: BorderRadius.all(Radius.circular(12)),
                       ),
                     Text("Daily Quote",
                         style: TextStyle(
